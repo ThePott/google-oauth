@@ -30,9 +30,17 @@ main#main div#profile-image-container {
     border: 1px solid lightblue;
 }
 
-/* main#main div#profile-image-container img#profile-image {
-    display: hidden;
-} */
+main#main div#profile-image-container img#profile-image {
+    width: 100%;
+}
+main#main p#profile-name {
+    height: 50px;
+    width: 100%;
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
 main#main button {
     width: 100%;
